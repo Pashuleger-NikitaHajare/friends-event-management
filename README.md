@@ -1,3 +1,4 @@
+HEAD
 # Friends Event Management — Website
 
 Static HTML/CSS/JS website for Friends Event Management, Dharashiv (Osmanabad), Maharashtra.
@@ -69,3 +70,6 @@ images/                  Real event photos, organized by category
 
 Everything is plain HTML — open any `.html` file in a text editor and change the text directly.
 No build step, no `npm install`, nothing to compile. Just edit and re-upload/redeploy.
+
+# friends-event-management
+
